@@ -8,7 +8,7 @@ The three methods:
 - **Deep ensembles**, which train several networks and read their disagreement.
 - **Conformal prediction**, which wraps any model and gives intervals with a coverage guarantee.
 
-The question behind the comparison is simple: when a method reports a 95% interval, does the truth fall inside it 95% of the time?
+For each method, the comparison checks whether the truth falls inside its 95% intervals 95% of the time.
 
 ## Status
 
