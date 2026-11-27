@@ -1,1 +1,1 @@
-Code shared between notebooks goes here. Empty until notebook 01.
+Code shared between the notebooks. Each file says at the top which source it follows.

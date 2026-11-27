@@ -1,0 +1,241 @@
+dataset,seed,method,region,coverage,width
+wave,1,GP,seen,0.942,1.6740615551941533
+wave,1,GP,gap,1.0,1.7353217146685123
+wave,1,GP,outside,0.886,2.183615006319451
+wave,1,ensemble,seen,0.802,1.2197293827257738
+wave,1,ensemble,gap,0.888,2.3108188554859597
+wave,1,ensemble,outside,0.426,1.9129585563511973
+wave,1,conformal,seen,0.952,1.8940957917284167
+wave,1,conformal,gap,0.998,1.8940957917284167
+wave,1,conformal,outside,0.616,1.8940957917284167
+wave,1,conformal + ensemble sd,seen,0.98,4.400229731053856
+wave,1,conformal + ensemble sd,gap,1.0,5.735462866705362
+wave,1,conformal + ensemble sd,outside,1.0,7.302416230883172
+wave,2,GP,seen,0.954,1.6729970592382006
+wave,2,GP,gap,1.0,1.728517171542031
+wave,2,GP,outside,0.886,2.2049543783731687
+wave,2,ensemble,seen,0.902,1.661097814202771
+wave,2,ensemble,gap,0.952,1.4048363756631637
+wave,2,ensemble,outside,0.768,2.293510827415535
+wave,2,conformal,seen,0.996,3.1455789564351657
+wave,2,conformal,gap,0.986,3.1455789564351657
+wave,2,conformal,outside,0.94,3.1455789564351657
+wave,2,conformal + ensemble sd,seen,0.99,6.44005507994701
+wave,2,conformal + ensemble sd,gap,1.0,5.164479165223059
+wave,2,conformal + ensemble sd,outside,1.0,7.9021000239462635
+wave,3,GP,seen,0.956,1.6755661192328166
+wave,3,GP,gap,1.0,1.7349405754773153
+wave,3,GP,outside,0.908,2.2287042982660537
+wave,3,ensemble,seen,0.846,1.3402534235808643
+wave,3,ensemble,gap,0.996,2.34349965016164
+wave,3,ensemble,outside,0.8,1.7234373480147889
+wave,3,conformal,seen,0.956,1.8149716881991054
+wave,3,conformal,gap,0.314,1.8149716881991054
+wave,3,conformal,outside,0.762,1.8149716881991051
+wave,3,conformal + ensemble sd,seen,0.998,13.455495133608585
+wave,3,conformal + ensemble sd,gap,0.998,12.680830287565428
+wave,3,conformal + ensemble sd,outside,1.0,25.522124859678204
+wave,4,GP,seen,0.948,1.6761554003857904
+wave,4,GP,gap,1.0,1.7573768090694644
+wave,4,GP,outside,0.744,2.234541855419543
+wave,4,ensemble,seen,0.908,1.6490564068111409
+wave,4,ensemble,gap,0.888,1.9931288797339481
+wave,4,ensemble,outside,1.0,4.438770651845757
+wave,4,conformal,seen,0.984,2.271815032658203
+wave,4,conformal,gap,0.344,2.271815032658203
+wave,4,conformal,outside,0.848,2.271815032658203
+wave,4,conformal + ensemble sd,seen,1.0,13.429274904884394
+wave,4,conformal + ensemble sd,gap,1.0,11.530881509991916
+wave,4,conformal + ensemble sd,outside,1.0,60.24056466429727
+wave,5,GP,seen,0.962,1.674569950761973
+wave,5,GP,gap,1.0,1.7197033500849384
+wave,5,GP,outside,0.89,2.2793420025329048
+wave,5,ensemble,seen,0.77,1.2656471106479048
+wave,5,ensemble,gap,0.93,1.5398061733575155
+wave,5,ensemble,outside,0.702,1.7676417663292707
+wave,5,conformal,seen,0.916,1.399572241058553
+wave,5,conformal,gap,0.98,1.3995722410585532
+wave,5,conformal,outside,0.48,1.399572241058553
+wave,5,conformal + ensemble sd,seen,0.92,2.606044988263512
+wave,5,conformal + ensemble sd,gap,0.908,1.7412224112966805
+wave,5,conformal + ensemble sd,outside,0.848,2.950218013630528
+wave,6,GP,seen,0.966,1.6727057029445742
+wave,6,GP,gap,1.0,1.721839991252068
+wave,6,GP,outside,0.868,2.2160761962405506
+wave,6,ensemble,seen,0.866,1.4223922067657622
+wave,6,ensemble,gap,0.308,0.8697161702838407
+wave,6,ensemble,outside,0.904,3.305592798508823
+wave,6,conformal,seen,0.954,1.7411223485441696
+wave,6,conformal,gap,0.734,1.7411223485441696
+wave,6,conformal,outside,0.676,1.7411223485441698
+wave,6,conformal + ensemble sd,seen,0.978,5.836771812981503
+wave,6,conformal + ensemble sd,gap,1.0,4.39821170019905
+wave,6,conformal + ensemble sd,outside,1.0,18.648113542349094
+wave,7,GP,seen,0.954,1.674506275544606
+wave,7,GP,gap,0.998,1.7609752912904157
+wave,7,GP,outside,0.896,2.2305933998795426
+wave,7,ensemble,seen,0.814,1.2650846022269646
+wave,7,ensemble,gap,0.876,1.1925161872582222
+wave,7,ensemble,outside,0.728,1.587951350114412
+wave,7,conformal,seen,0.99,2.3497500789296155
+wave,7,conformal,gap,1.0,2.3497500789296155
+wave,7,conformal,outside,0.922,2.3497500789296155
+wave,7,conformal + ensemble sd,seen,0.99,6.115730782595056
+wave,7,conformal + ensemble sd,gap,1.0,8.083693007515546
+wave,7,conformal + ensemble sd,outside,1.0,9.26986447879421
+wave,8,GP,seen,0.964,1.673512157247904
+wave,8,GP,gap,1.0,1.7329358347254207
+wave,8,GP,outside,0.91,2.211031201273417
+wave,8,ensemble,seen,0.804,1.3031433959665064
+wave,8,ensemble,gap,0.992,1.5099383915879394
+wave,8,ensemble,outside,0.576,1.7660136087553255
+wave,8,conformal,seen,0.984,2.323800206905055
+wave,8,conformal,gap,1.0,2.323800206905055
+wave,8,conformal,outside,0.914,2.323800206905055
+wave,8,conformal + ensemble sd,seen,0.986,4.7328066025116655
+wave,8,conformal + ensemble sd,gap,1.0,7.1760959421425925
+wave,8,conformal + ensemble sd,outside,1.0,10.251621788733168
+wave,9,GP,seen,0.942,1.6734478913767525
+wave,9,GP,gap,1.0,1.737625778952749
+wave,9,GP,outside,0.872,2.201442715732318
+wave,9,ensemble,seen,0.788,1.25358604053453
+wave,9,ensemble,gap,0.676,1.881736940555154
+wave,9,ensemble,outside,0.834,2.0902341047922213
+wave,9,conformal,seen,0.952,1.8839678622945149
+wave,9,conformal,gap,0.894,1.8839678622945149
+wave,9,conformal,outside,0.828,1.8839678622945149
+wave,9,conformal + ensemble sd,seen,0.922,1.9806904323821273
+wave,9,conformal + ensemble sd,gap,0.974,3.025509787466457
+wave,9,conformal + ensemble sd,outside,0.962,3.066233037174373
+wave,10,GP,seen,0.944,1.674716493398988
+wave,10,GP,gap,1.0,1.7343054915796443
+wave,10,GP,outside,0.89,2.164341498692019
+wave,10,ensemble,seen,0.82,1.288663384018029
+wave,10,ensemble,gap,0.938,1.8676610501255742
+wave,10,ensemble,outside,0.764,1.8385387386804533
+wave,10,conformal,seen,0.974,2.0002566865087585
+wave,10,conformal,gap,0.96,2.0002566865087585
+wave,10,conformal,outside,0.632,2.0002566865087585
+wave,10,conformal + ensemble sd,seen,0.97,2.639469565323335
+wave,10,conformal + ensemble sd,gap,1.0,3.2541737122853065
+wave,10,conformal + ensemble sd,outside,0.982,3.8634605823501555
+oscillator,1,GP,seen,0.912,0.5349838019742555
+oscillator,1,GP,gap,0.992,1.0166762311558941
+oscillator,1,GP,outside,0.982,2.0800482077031845
+oscillator,1,ensemble,seen,0.846,0.48875053754835684
+oscillator,1,ensemble,gap,0.764,1.7397845496139472
+oscillator,1,ensemble,outside,0.976,1.1876565517834319
+oscillator,1,conformal,seen,0.914,0.5975312800314312
+oscillator,1,conformal,gap,0.244,0.5975312800314312
+oscillator,1,conformal,outside,0.554,0.5975312800314312
+oscillator,1,conformal + ensemble sd,seen,0.996,1.3143774320294852
+oscillator,1,conformal + ensemble sd,gap,0.476,2.1425524990504883
+oscillator,1,conformal + ensemble sd,outside,0.998,1.6055276878534652
+oscillator,2,GP,seen,0.982,0.7130995030711714
+oscillator,2,GP,gap,0.998,1.517362282036945
+oscillator,2,GP,outside,0.998,2.3982797419975546
+oscillator,2,ensemble,seen,0.854,0.5475431673979997
+oscillator,2,ensemble,gap,0.21,1.258470840149752
+oscillator,2,ensemble,outside,0.896,1.5955749411000801
+oscillator,2,conformal,seen,0.998,1.0506884588722092
+oscillator,2,conformal,gap,0.076,1.0506884588722092
+oscillator,2,conformal,outside,0.51,1.0506884588722092
+oscillator,2,conformal + ensemble sd,seen,0.988,2.2304612680872977
+oscillator,2,conformal + ensemble sd,gap,0.724,3.459418680783361
+oscillator,2,conformal + ensemble sd,outside,1.0,3.641177167964722
+oscillator,3,GP,seen,0.922,0.536024209457748
+oscillator,3,GP,gap,0.972,0.9640142264879267
+oscillator,3,GP,outside,0.994,2.231269985155355
+oscillator,3,ensemble,seen,0.986,1.1496796012843564
+oscillator,3,ensemble,gap,0.992,1.5276118542006423
+oscillator,3,ensemble,outside,0.886,0.8364454793579031
+oscillator,3,conformal,seen,1.0,1.1367660868557652
+oscillator,3,conformal,gap,0.22,1.1367660868557652
+oscillator,3,conformal,outside,0.944,1.1367660868557652
+oscillator,3,conformal + ensemble sd,seen,0.998,2.1323630497367123
+oscillator,3,conformal + ensemble sd,gap,0.764,2.5462079784744507
+oscillator,3,conformal + ensemble sd,outside,1.0,3.3002516034752833
+oscillator,4,GP,seen,0.908,0.535512649051358
+oscillator,4,GP,gap,0.96,0.9825558208542564
+oscillator,4,GP,outside,0.984,2.223735084199675
+oscillator,4,ensemble,seen,0.92,0.5923829623723911
+oscillator,4,ensemble,gap,0.864,1.0159141266475697
+oscillator,4,ensemble,outside,0.664,1.0496355165151459
+oscillator,4,conformal,seen,0.992,0.9380493348302471
+oscillator,4,conformal,gap,0.7,0.9380493348302471
+oscillator,4,conformal,outside,0.698,0.9380493348302471
+oscillator,4,conformal + ensemble sd,seen,1.0,1.3264964171247653
+oscillator,4,conformal + ensemble sd,gap,0.988,2.6670372593781977
+oscillator,4,conformal + ensemble sd,outside,1.0,4.251543573068118
+oscillator,5,GP,seen,0.944,0.5385680735353048
+oscillator,5,GP,gap,0.984,1.780851164281757
+oscillator,5,GP,outside,0.996,2.6244922683424985
+oscillator,5,ensemble,seen,0.862,0.49951775397796416
+oscillator,5,ensemble,gap,0.292,0.9097931071424514
+oscillator,5,ensemble,outside,0.468,0.5547433036929251
+oscillator,5,conformal,seen,0.994,0.8606751366633625
+oscillator,5,conformal,gap,0.5,0.8606751366633625
+oscillator,5,conformal,outside,0.514,0.8606751366633625
+oscillator,5,conformal + ensemble sd,seen,0.95,0.7107810058283421
+oscillator,5,conformal + ensemble sd,gap,0.992,2.59565166312152
+oscillator,5,conformal + ensemble sd,outside,0.46,0.8341025026740221
+oscillator,6,GP,seen,0.984,0.7120059323010353
+oscillator,6,GP,gap,0.996,1.167733816381743
+oscillator,6,GP,outside,0.996,2.432728189645013
+oscillator,6,ensemble,seen,0.902,0.5663101033389938
+oscillator,6,ensemble,gap,0.038,0.8246286566397424
+oscillator,6,ensemble,outside,0.498,1.2738194780058971
+oscillator,6,conformal,seen,0.97,0.6905530387683477
+oscillator,6,conformal,gap,0.052,0.6905530387683477
+oscillator,6,conformal,outside,0.252,0.6905530387683477
+oscillator,6,conformal + ensemble sd,seen,0.982,1.4487291520165706
+oscillator,6,conformal + ensemble sd,gap,0.306,1.5619667300302098
+oscillator,6,conformal + ensemble sd,outside,1.0,3.20486660727519
+oscillator,7,GP,seen,0.922,0.5340440395976066
+oscillator,7,GP,gap,0.986,0.9649536909913415
+oscillator,7,GP,outside,0.994,2.281001531619605
+oscillator,7,ensemble,seen,0.894,0.5215226484542341
+oscillator,7,ensemble,gap,0.08,0.4992937011268003
+oscillator,7,ensemble,outside,0.31,0.5442162731586379
+oscillator,7,conformal,seen,0.998,0.8799062034592036
+oscillator,7,conformal,gap,0.364,0.8799062034592037
+oscillator,7,conformal,outside,0.77,0.8799062034592036
+oscillator,7,conformal + ensemble sd,seen,0.976,1.0877149584526347
+oscillator,7,conformal + ensemble sd,gap,0.458,1.1905298696435511
+oscillator,7,conformal + ensemble sd,outside,0.934,1.3142632731348085
+oscillator,8,GP,seen,0.92,0.5346856471917155
+oscillator,8,GP,gap,0.968,1.0014933836500708
+oscillator,8,GP,outside,0.994,2.2172758812783186
+oscillator,8,ensemble,seen,0.918,0.54480989975694
+oscillator,8,ensemble,gap,0.142,0.9496338018854015
+oscillator,8,ensemble,outside,0.622,0.6939722651412596
+oscillator,8,conformal,seen,1.0,1.177460901623755
+oscillator,8,conformal,gap,0.268,1.177460901623755
+oscillator,8,conformal,outside,0.936,1.177460901623755
+oscillator,8,conformal + ensemble sd,seen,0.998,1.8458133423461232
+oscillator,8,conformal + ensemble sd,gap,1.0,3.788818250401321
+oscillator,8,conformal + ensemble sd,outside,1.0,2.3310674898906667
+oscillator,9,GP,seen,0.918,0.5357993737429749
+oscillator,9,GP,gap,0.982,1.40315974312447
+oscillator,9,GP,outside,0.992,2.1928846037635243
+oscillator,9,ensemble,seen,0.886,0.5469522929775943
+oscillator,9,ensemble,gap,0.136,0.7329502945704532
+oscillator,9,ensemble,outside,0.966,1.4106782651700287
+oscillator,9,conformal,seen,0.958,0.6850574806623652
+oscillator,9,conformal,gap,0.204,0.6850574806623652
+oscillator,9,conformal,outside,0.632,0.6850574806623652
+oscillator,9,conformal + ensemble sd,seen,0.888,0.565058695992606
+oscillator,9,conformal + ensemble sd,gap,0.108,0.5418649032514491
+oscillator,9,conformal + ensemble sd,outside,0.988,1.987761411363152
+oscillator,10,GP,seen,0.922,0.536248434119364
+oscillator,10,GP,gap,0.986,1.0188179587754902
+oscillator,10,GP,outside,0.996,2.1369781878818292
+oscillator,10,ensemble,seen,0.886,0.5118091410528767
+oscillator,10,ensemble,gap,0.58,0.6576978583958685
+oscillator,10,ensemble,outside,0.354,0.6830711560084897
+oscillator,10,conformal,seen,0.962,0.6760470846969308
+oscillator,10,conformal,gap,0.3,0.6760470846969308
+oscillator,10,conformal,outside,0.324,0.6760470846969308
+oscillator,10,conformal + ensemble sd,seen,0.986,0.8567911946010086
+oscillator,10,conformal + ensemble sd,gap,0.998,1.8463081220712
+oscillator,10,conformal + ensemble sd,outside,0.628,1.4757214987691811

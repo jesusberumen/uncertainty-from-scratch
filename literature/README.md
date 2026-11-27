@@ -1,6 +1,6 @@
 # Reading list
 
-Read in this order. Each source has a notes file in `notes/` that answers three things: what the source claims, what this project takes from it, and what was unclear on the first read.
+Read in this order. Each source has a notes file in `notes/` with what the source claims, what this project takes from it, and what was unclear to me on the first read. Notes for sources 1 and 2 are combined in `00-confidence-intervals.md`, as answers to the questions in notebook 00.
 
 | # | Source | Read for | Notebook |
 |---|---|---|---|
