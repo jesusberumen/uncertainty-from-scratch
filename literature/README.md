@@ -13,6 +13,22 @@ Read in this order. Each source has a notes file in `notes/` with what the sourc
 
 Rasmussen and Williams is free at <https://gaussianprocess.org/gpml/>. Angelopoulos and Bates is on arXiv as 2107.07511.
 
+## Next: physics inside the model
+
+The project ends with a question: the neural networks failed exactly where they had no data, so does building the physics into a model change how far it can be trusted? These are the sources I am reading next, in order. They have no notebooks yet.
+
+| # | Source | Read for |
+|---|---|---|
+| 7 | Ghattas and Willcox (2021), *Acta Numerica*, parts 1 and 3 | Overview: inverse problems and model reduction as two ways to learn physics-based models from data |
+| 8 | Kramer, Peherstorfer and Willcox (2024), *Annual Review of Fluid Mechanics* | Operator Inference: reduced models with a structure fixed by the governing equations, fitted to simulation data |
+| 9 | Peherstorfer and Willcox (2016), *CMAME* | The original Operator Inference paper |
+| 10 | Kapteyn, Pretorius and Willcox (2021), *Nature Computational Science* | Digital twins as probabilistic graphical models |
+| 11 | Nelsen and Stuart (2024), *SIAM Review*, sections 1 and 2 | Operator learning with random features, which is close to Gaussian process regression (notebook 01) |
+| 12 | Nelsen (2024), PhD thesis, abstract and introduction | Why operator learning needs statistical theory, not only test-set error |
+| 13 | Peherstorfer, Willcox and Gunzburger (2018), *SIAM Review* | Multifidelity methods for uncertainty quantification (skim) |
+
+Where to find them: Ghattas and Willcox at <https://kiwi.oden.utexas.edu/papers/Learning-from-data-inverse-problems-model-reduction-Ghattas-Willcox.pdf>, Kramer et al. at <https://doi.org/10.1146/annurev-fluid-121021-025220>, Kapteyn et al. on arXiv as 2012.05841, Nelsen and Stuart on arXiv as 2408.06526, and Nelsen's thesis at <https://thesis.library.caltech.edu/16383/>.
+
 ## Notes template
 
 ```

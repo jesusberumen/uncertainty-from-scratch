@@ -77,6 +77,7 @@ references.bib      bibliography
 - Regularized ensembles, or a floor on the predicted variance
 - A GP whose noise level depends on x
 - A problem with several inputs, where an exact GP gets expensive
+- Models with the physics built in. The reading for this is in the second table of [`literature/README.md`](literature/README.md)
 
 ## Reading
 
