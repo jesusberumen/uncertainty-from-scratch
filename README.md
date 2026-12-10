@@ -42,7 +42,7 @@ Read them in order. Each one starts from what the previous one could not do.
 You need Python 3.10 or newer.
 
 ```
-git clone https://github.com/qgalinier/uncertainty-from-scratch
+git clone https://github.com/jesusberumen/uncertainty-from-scratch
 cd uncertainty-from-scratch
 pip install -r requirements.txt
 jupyter lab notebooks/
